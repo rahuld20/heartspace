@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>Book a Free Demo · The HeartSpace</title>
+  <meta name="description" content="Try The HeartSpace with a free group demo session. Tell us a little about you and we'll hold a space." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container container--wide page-hero__inner" data-reveal>
+        <span class="eyebrow">Your first step</span>
+        <h1>Book a free demo</h1>
+        <p>New to The HeartSpace? Begin with a complimentary <strong>group demo session</strong>.
+           No experience needed — just bring yourself and your breath.</p>
+      </div>
+    </header>
+
+    <section class="section--tight">
+      <div class="container container--wide">
+        <div class="contact-grid">
+          <!-- The form -->
+          <div class="card contact-form" data-reveal>
+            <h2 style="font-size:var(--step-2);margin-bottom:0.35rem">Book your free demo</h2>
+            <p class="muted" style="margin-bottom:1.75rem">Tell us a little about you — we'll confirm on WhatsApp within 24 hours.</p>
+            <form class="form-stack" data-form novalidate
+                  data-success="Thank you — your demo request is in. We'll reach out on WhatsApp within 24 hours to confirm your group session.">
+              <div class="field-row">
+                <div class="field">
+                  <label for="d-name">Full name *</label>
+                  <input class="input" id="d-name" name="name" type="text" data-rule="name" placeholder="e.g. Ananya Rao" autocomplete="name" required />
+                  <span class="error">Please enter your name.</span>
+                </div>
+                <div class="field">
+                  <label for="d-email">Email *</label>
+                  <input class="input" id="d-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required />
+                  <span class="error">Please enter a valid email address.</span>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="d-phone">WhatsApp number *</label>
+                  <div class="phone-group">
+                    <select class="select" aria-label="Country code">
+                      <option>+91</option><option>+1</option><option>+44</option><option>+61</option><option>+971</option>
+                    </select>
+                    <input class="input" id="d-phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit number" autocomplete="tel" required />
+                  </div>
+                  <span class="error">Please enter a valid 10-digit mobile number.</span>
+                </div>
+                <div class="field">
+                  <label for="d-type">Demo type</label>
+                  <select class="select" id="d-type">
+                    <option>Group Session Demo (Yoga)</option>
+                    <option>Group Session Demo (Meditation)</option>
+                    <option>Group Session Demo (Breathwork)</option>
+                  </select>
+                  <span class="hint" style="font-size:0.76rem">Group demos only, for now.</span>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="d-exp">Experience level</label>
+                  <select class="select" id="d-exp">
+                    <option>Complete beginner</option><option>Some experience</option><option>Regular practitioner</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="d-when">Preferred day / time</label>
+                  <input class="input" id="d-when" type="text" placeholder="e.g. Weekday mornings…" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="d-msg">Anything you'd like us to know?</label>
+                <textarea class="textarea" id="d-msg" placeholder="Injuries, intentions, questions — all welcome."></textarea>
+              </div>
+              <label class="check">
+                <input type="checkbox" required />
+                <span>I'd like to receive session details and gentle updates via email / WhatsApp.</span>
+              </label>
+              <button class="btn btn--gold btn--block" type="submit" style="margin-top:0.25rem">Request My Free Demo</button>
+            </form>
+          </div>
+
+          <!-- Reassurance sidebar -->
+          <aside class="stack-lg" data-reveal data-reveal-delay="120">
+            <div>
+              <span class="eyebrow">What to expect</span>
+              <h3 style="margin-top:.75rem">A gentle, no-pressure first taste</h3>
+              <p class="muted" style="margin-top:.75rem">Our demo is a real group class, held online over Zoom or at our Pune studio. Come as you are.</p>
+            </div>
+            <ul class="stack" style="gap:1rem">
+              <li class="info-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Completely free — no card required</span></li>
+              <li class="info-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Suitable for absolute beginners</span></li>
+              <li class="info-row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Confirmed personally on WhatsApp within 24 hours</span></li>
+              <li class="info-row" style="border:none"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Meet a teacher and the community before you commit</span></li>
+            </ul>
+            <div class="notice">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg>
+              <div>Looking for private or 1:1 sessions? Mention it in your message and we'll guide you.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

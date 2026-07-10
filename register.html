@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>Create Account · The HeartSpace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="" data-layout="bare">
+  <div class="auth">
+    <aside class="auth__aside">
+      <img class="auth__bg" src="assets/images/Hero.png" alt="" data-fallback />
+      <div class="auth__aside-inner">
+        <a class="brand" href="index.html">
+          <img class="brand__logo" src="assets/images/brand-logo.png" alt="The HeartSpace" />
+        </a>
+        <blockquote>“Wellness is not a luxury.<br>It is a homecoming.”</blockquote>
+        <p>Create your account to book sessions, save essentials to your wishlist and track your practice.</p>
+      </div>
+    </aside>
+
+    <div class="auth__form">
+      <div class="auth__form-inner">
+        <a class="auth__back" href="index.html">← Back to home</a>
+        <h1>Create account</h1>
+        <p class="muted" style="margin-bottom:1.75rem">Begin your journey with us.</p>
+
+        <form class="form-stack" data-form data-auth="register" novalidate>
+          <div class="form-alert" hidden></div>
+          <div class="field">
+            <label for="r-name">Full name</label>
+            <input class="input" id="r-name" name="name" type="text" data-rule="name" placeholder="e.g. Ananya Rao" autocomplete="name" required />
+            <span class="error">Please enter your name (letters only).</span>
+          </div>
+          <div class="field">
+            <label for="r-email">Email</label>
+            <input class="input" id="r-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required />
+            <span class="error">Please enter a valid email address.</span>
+          </div>
+          <div class="field">
+            <label for="r-phone">Mobile number</label>
+            <div class="phone-group">
+              <select class="select" aria-label="Country code"><option>+91</option><option>+1</option><option>+44</option><option>+61</option><option>+971</option></select>
+              <input class="input" id="r-phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit number" autocomplete="tel" required />
+            </div>
+            <span class="error">Please enter a valid 10-digit mobile number.</span>
+          </div>
+          <div class="field">
+            <label for="r-pass">Password</label>
+            <input class="input" id="r-pass" name="password" type="password" minlength="6" placeholder="At least 6 characters" autocomplete="new-password" required />
+            <span class="error">Please choose a password of at least 6 characters.</span>
+          </div>
+          <label class="check"><input type="checkbox" required /><span>I agree to the <a href="terms.html" class="gold">Terms</a> and <a href="privacy.html" class="gold">Privacy Policy</a>.</span></label>
+          <button class="btn btn--gold btn--block" type="submit" style="margin-top:0.25rem">Create Account</button>
+          <div class="divider">or continue with</div>
+          <div class="social-btns">
+            <a class="social-btn" href="#">Google</a>
+            <a class="social-btn" href="#">Apple</a>
+          </div>
+          <p class="text-center muted">Already have an account? <a href="login.html" class="gold">Sign in</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

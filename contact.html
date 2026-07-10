@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>Contact · The HeartSpace</title>
+  <meta name="description" content="We'd love to hear from you. Reach The HeartSpace by WhatsApp, email or the contact form — we respond within 24 hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container container--wide page-hero__inner" data-reveal>
+        <span class="eyebrow">Say hello</span>
+        <h1>We'd love to hear from you</h1>
+        <p>No query is too small. Reach out however feels easiest — we respond within 24 hours,
+           usually much sooner.</p>
+      </div>
+    </header>
+
+    <section class="section--tight">
+      <div class="container container--wide">
+        <div class="contact-grid">
+          <!-- Contact form -->
+          <div class="card contact-form" data-reveal>
+            <h2 style="font-size:var(--step-2);margin-bottom:0.35rem">Send us a message</h2>
+            <p class="muted" style="margin-bottom:1.75rem">Fill in the form and we'll be in touch within 24 hours.</p>
+            <form class="form-stack" data-form novalidate
+                  data-success="Thank you for reaching out. Your message has landed with us — we'll reply within 24 hours.">
+              <div class="field-row">
+                <div class="field">
+                  <label for="c-name">Full name *</label>
+                  <input class="input" id="c-name" name="name" type="text" data-rule="name" placeholder="e.g. Ananya Rao" autocomplete="name" required />
+                  <span class="error">Please enter your name.</span>
+                </div>
+                <div class="field">
+                  <label for="c-email">Email *</label>
+                  <input class="input" id="c-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required />
+                  <span class="error">Please enter a valid email address.</span>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="c-phone">Contact number *</label>
+                  <div class="phone-group">
+                    <select class="select" aria-label="Country code"><option>+91</option><option>+1</option><option>+44</option><option>+61</option><option>+971</option></select>
+                    <input class="input" id="c-phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit number" autocomplete="tel" required />
+                  </div>
+                  <span class="error">Please enter a valid 10-digit mobile number.</span>
+                </div>
+                <div class="field">
+                  <label for="c-subject">Subject</label>
+                  <select class="select" id="c-subject">
+                    <option>General Enquiry</option><option>Booking Help</option>
+                    <option>Product Query</option><option>Partnerships</option><option>Press</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="c-city">City <span class="muted">(optional)</span></label>
+                <input class="input" id="c-city" type="text" placeholder="Helps with in-person enquiries" />
+              </div>
+              <div class="field">
+                <label for="c-msg">Message *</label>
+                <textarea class="textarea" id="c-msg" name="message" minlength="10" placeholder="How can we help?" required></textarea>
+                <span class="error">Please write us a short message (at least 10 characters).</span>
+              </div>
+              <button class="btn btn--gold btn--block" type="submit" style="margin-top:0.25rem">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact channels -->
+          <aside class="stack-lg" data-reveal data-reveal-delay="120">
+            <a class="value-card" href="https://wa.me/910000000000" target="_blank" rel="noopener" style="display:block">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.9 7L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg>
+              <h4>WhatsApp us</h4><p>+91 00000 00000 · tap to chat</p>
+            </a>
+            <a class="value-card" href="mailto:hello@theheartspace.in" style="display:block">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg>
+              <h4>Email us</h4><p>hello@theheartspace.in</p>
+            </a>
+            <div class="value-card">
+              <h4>Join our WhatsApp community</h4>
+              <p style="margin-bottom:1rem">A warm circle of seekers sharing practice, prompts and encouragement.</p>
+              <a class="btn btn--primary btn--sm" href="https://wa.me/910000000000" target="_blank" rel="noopener">Join the Community</a>
+            </div>
+            <div>
+              <h4 style="margin-bottom:.75rem">Find us</h4>
+              <p class="muted">The HeartSpace Studio · Koregaon Park, Pune, Maharashtra, India</p>
+              <div class="footer__social" style="margin-top:1rem">
+                <a href="https://instagram.com/theheartspace" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+                <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1z" fill="currentColor" stroke="none"/></svg></a>
+                <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M11 9l4 3-4 3V9z" fill="currentColor" stroke="none"/></svg></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

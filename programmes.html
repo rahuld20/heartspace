@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>Programmes · The HeartSpace</title>
+  <meta name="description" content="Book yoga sessions, breathwork workshops, retreats, online programmes and community events — live online and in person at The HeartSpace." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="programmes">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <!-- Page hero -->
+    <header class="page-hero">
+      <div class="container container--wide page-hero__inner" data-reveal>
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Programmes</span>
+        </nav>
+        <span class="eyebrow" style="margin-top:1rem">Sessions · Workshops · Retreats · Online · Events</span>
+        <h1>Find your practice</h1>
+        <p>From a single morning flow to a four-day retreat above the Ganga — choose the
+           experience that meets you where you are. Prices shown in your selected currency.</p>
+      </div>
+    </header>
+
+    <section class="section--tight">
+      <div class="container container--wide">
+        <!-- Filter chips (built by render.js from the data) -->
+        <div class="filters" id="programmes-grid-filters" role="tablist" aria-label="Filter programmes" style="margin-bottom:2rem" data-reveal></div>
+        <!-- Programme cards (built by render.js) -->
+        <div class="grid grid-3" id="programmes-grid"></div>
+      </div>
+    </section>
+
+    <!-- International payment note -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="notice" data-reveal>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+          <div><strong>Joining us from outside India?</strong> Online classes and programmes accept
+          international payment (USD, EUR, GBP & more). Switch currency any time from the top bar.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

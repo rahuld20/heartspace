@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>Checkout · The HeartSpace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="checkout">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <div class="container container--wide" style="padding-top:8rem;padding-bottom:var(--space-2xl)">
+      <h1 style="margin-bottom:2rem">Checkout</h1>
+      <!-- Account gate (filled by render.js when the visitor isn't signed in) -->
+      <div id="checkout-gate"></div>
+      <div class="checkout-grid" id="checkout-body">
+        <!-- Details form -->
+        <div class="card" style="padding:clamp(1.5rem,4vw,2.5rem)">
+          <form class="stack-lg" data-form novalidate
+                data-success="Thank you! Your order flow is ready. When the payment backend is connected, this completes securely via Razorpay (India) or Stripe (international).">
+            <div>
+              <h3 style="margin-bottom:1rem">Contact</h3>
+              <div class="grid grid-2" style="gap:1rem">
+                <div class="field"><label for="co-name">Full name *</label><input class="input" id="co-name" type="text" required /><span class="error">Required.</span></div>
+                <div class="field"><label for="co-email">Email *</label><input class="input" id="co-email" type="email" required /><span class="error">Enter a valid email.</span></div>
+              </div>
+            </div>
+            <div>
+              <h3 style="margin-bottom:1rem">Shipping address <span class="muted" style="font-size:var(--step--1)">(India only)</span></h3>
+              <div class="stack" style="gap:1rem">
+                <div class="field"><label for="co-addr">Address *</label><input class="input" id="co-addr" type="text" required /><span class="error">Required.</span></div>
+                <div class="grid grid-3" style="gap:1rem">
+                  <div class="field"><label for="co-city">City *</label><input class="input" id="co-city" type="text" required /><span class="error">Required.</span></div>
+                  <div class="field"><label for="co-state">State *</label><input class="input" id="co-state" type="text" required /><span class="error">Required.</span></div>
+                  <div class="field"><label for="co-pin">Pincode *</label><input class="input" id="co-pin" type="text" required /><span class="error">Required.</span></div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 style="margin-bottom:1rem">Payment</h3>
+              <div class="pay-methods">
+                <label class="pay-method"><input type="radio" name="pay" checked /><span>UPI · GPay / PhonePe / Paytm <span class="badge badge--dark">India</span></span></label>
+                <label class="pay-method"><input type="radio" name="pay" /><span>Credit / Debit Card</span></label>
+                <label class="pay-method"><input type="radio" name="pay" /><span>International Card · Apple Pay / Google Pay <span class="badge">Stripe</span></span></label>
+              </div>
+              <p class="muted" style="font-size:var(--step--1);margin-top:.75rem">Card details are never stored on our servers — handled securely by Razorpay / Stripe.</p>
+            </div>
+            <button class="btn btn--gold btn--block" type="submit">Pay Now</button>
+          </form>
+        </div>
+
+        <!-- Order summary -->
+        <aside class="summary-box stack">
+          <h3>Order Summary</h3>
+          <div id="checkout-summary"><!-- rendered by render.js --></div>
+          <div class="notice" style="margin-top:1rem">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+            <div style="font-size:var(--step--1)">Currency auto-selected from your location. Change it any time from the top bar.</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>My Wishlist · The HeartSpace</title>
+  <meta name="description" content="Products you've saved for later at The HeartSpace." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="wishlist">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container container--wide page-hero__inner" data-reveal>
+        <span class="eyebrow">Saved for later</span>
+        <h1>My Wishlist</h1>
+        <p>The pieces you're drawn to, kept in one place. Move them to your cart whenever you're ready.</p>
+      </div>
+    </header>
+
+    <section class="section--tight">
+      <div class="container container--wide">
+        <!-- Rendered by render.js from your saved items -->
+        <div class="grid grid-4" id="wishlist-root"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

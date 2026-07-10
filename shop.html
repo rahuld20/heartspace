@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>Wellness Essentials · The HeartSpace</title>
+  <meta name="description" content="A considered collection of wellness essentials — yoga mats, meditation cushions, journals, essential oils and more. Ships within India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="shop">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <!-- Hero banner with image -->
+    <header class="page-hero page-hero--image">
+      <img class="page-hero__bg" src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1600&q=80" alt="Wellness objects laid out on linen" data-fallback />
+      <div class="container container--wide page-hero__inner" data-reveal>
+        <nav class="crumbs" aria-label="Breadcrumb" style="color:rgba(248,243,236,.7)">
+          <a href="index.html" style="color:inherit">Home</a> <span>/</span> <span>Wellness Essentials</span>
+        </nav>
+        <span class="eyebrow" style="margin-top:1rem;color:var(--coral-300)">Wellness Essentials</span>
+        <h1>Objects for your practice</h1>
+        <p>Naturally made, thoughtfully sourced. Everything you need to build a practice that lasts.</p>
+      </div>
+    </header>
+
+    <!-- India-only shipping notice -->
+    <section class="section--tight">
+      <div class="container container--wide">
+        <div class="notice" data-reveal>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><strong>Shipping within India.</strong> Our Wellness Essentials currently ship across India only.
+          International shipping is on its way — <a href="contact.html" class="gold">join our list</a> to be the first to know.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--tight">
+      <div class="container container--wide">
+        <div class="filters" id="shop-grid-filters" role="tablist" aria-label="Filter products" style="margin-bottom:2rem" data-reveal></div>
+        <div class="grid grid-4" id="shop-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <title>Sign In · The HeartSpace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-root="./" data-page="" data-layout="bare">
+  <div class="auth">
+    <!-- Brand / imagery side -->
+    <aside class="auth__aside">
+      <img class="auth__bg" src="assets/images/Hero.png" alt="" data-fallback />
+      <div class="auth__aside-inner">
+        <a class="brand" href="index.html">
+          <img class="brand__logo" src="assets/images/brand-logo.png" alt="The HeartSpace" />
+        </a>
+        <blockquote>“A space to return<br>to your heart.”</blockquote>
+        <p>Sign in to view your bookings, Zoom links, orders and practice history — all in one calm place.</p>
+      </div>
+    </aside>
+
+    <!-- Form side -->
+    <div class="auth__form">
+      <div class="auth__form-inner">
+        <a class="auth__back" href="index.html">← Back to home</a>
+        <h1>Welcome back</h1>
+        <p class="muted" style="margin-bottom:1.75rem">Sign in to your sanctuary.</p>
+
+        <div class="notice" style="margin-bottom:1.5rem">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg>
+          <div><strong>Demo login:</strong> use <strong>ananya@heartspace.in</strong> / <strong>demo1234</strong> — or create a new account.</div>
+        </div>
+
+        <form class="form-stack" data-form data-auth="login" novalidate>
+          <div class="form-alert" hidden></div>
+          <div class="field">
+            <label for="l-email">Email</label>
+            <input class="input" id="l-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required />
+            <span class="error">Please enter a valid email address.</span>
+          </div>
+          <div class="field">
+            <label for="l-pass">Password</label>
+            <input class="input" id="l-pass" name="password" type="password" placeholder="Your password" autocomplete="current-password" required />
+            <span class="error">Please enter your password.</span>
+            <a href="#" class="hint gold" style="align-self:flex-end;margin-top:.35rem">Forgot password?</a>
+          </div>
+          <button class="btn btn--gold btn--block" type="submit">Sign In</button>
+          <div class="divider">or continue with</div>
+          <div class="social-btns">
+            <a class="social-btn" href="#">Google</a>
+            <a class="social-btn" href="#">Apple</a>
+          </div>
+          <p class="text-center muted">New to the sanctuary? <a href="register.html" class="gold">Create an account</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
